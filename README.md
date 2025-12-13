@@ -49,7 +49,7 @@ Successfully tagged cmd-injection-lab:latest
 
 ```bash
 docker run -d \
-  -p 8080:80 \
+  -p 8081:80 \
   --name cmd-injection-lab \
   cmd-injection-lab
 ```
@@ -61,5 +61,5 @@ docker run -d \
 Open your browser and go to:
 
 ```
-http://localhost:8080
+http://localhost:8081
 ```

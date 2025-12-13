@@ -1,7 +1,17 @@
+#Command Injection Labs
+
 
 The lab is designed for **security testing / CTF practice** and runs inside a Docker container.
 
 ---
+
+## 📚 Author / Credits
+
+**Author:** Yell Phone Naing  
+Created for **security learning & CTF practice**.
+
+Happy hacking! 🚩
+
 
 ## 📦 Requirements
 
